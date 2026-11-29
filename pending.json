@@ -1,64 +1,4 @@
 {
-  "ae9cf6a94e": {
-    "company": "PayPal",
-    "role_type": "fintech",
-    "job": {
-      "id": "/job/Bangalore-Karnataka-India/Software-Engineer_R0138600",
-      "title": "Software Engineer",
-      "location": {
-        "name": "Bangalore, Karnataka, India"
-      },
-      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138600",
-      "_source": "workday",
-      "_token": "paypal:wd1:jobs",
-      "_content": null
-    }
-  },
-  "768fcce4b6": {
-    "company": "HP",
-    "role_type": "tech",
-    "job": {
-      "id": "/job/Bengaluru-Karnataka-India/AI---Data-Analytics_3164052-1",
-      "title": "Data Scientist - AI Developer",
-      "location": {
-        "name": "Bengaluru, Karnataka, India"
-      },
-      "absolute_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI---Data-Analytics_3164052-1",
-      "_source": "workday",
-      "_token": "hp:wd5:ExternalCareerSite",
-      "_content": null
-    }
-  },
-  "0d6f13b43d": {
-    "company": "HP",
-    "role_type": "tech",
-    "job": {
-      "id": "/job/Bengaluru-Karnataka-India/AI-and-Automation-Developer_3170449-1",
-      "title": "AI and Automation Developer",
-      "location": {
-        "name": "Bengaluru, Karnataka, India"
-      },
-      "absolute_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI-and-Automation-Developer_3170449-1",
-      "_source": "workday",
-      "_token": "hp:wd5:ExternalCareerSite",
-      "_content": null
-    }
-  },
-  "bad518f246": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10605092",
-      "title": "Software Development Engineer, SW-Device OS",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Lab126 is an inventive research and development company that designs and engineers high-profile consumer electronics. Lab126 began in 2004 as a subsidiary of Amazon.com, Inc., originally creating"
-    }
-  },
   "0dff16aa2e": {
     "company": "Twilio",
     "role_type": "tech",
@@ -1197,6 +1137,66 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Prime Video is reimagining the live streaming experience, combining high-quality video delivery with interactive features across some of the world's most popular sports properties. We're looking for a"
+    }
+  },
+  "3000bf2268": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10616176",
+      "title": "Software Development Engineer III",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "At Amazon, the Leadership Principle \"Strive to be Earth\u2019s Best Employer\" challenges us to create a safer, more productive, higher-performing, diverse, and just work environment. It reinforces the operating"
+    }
+  },
+  "c3cebbb378": {
+    "company": "Adobe",
+    "role_type": "tech",
+    "job": {
+      "id": "/job/Noida/Software-Development-Engineer-3_R173673",
+      "title": "Software Development Engineer 3",
+      "location": {
+        "name": "Noida"
+      },
+      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
+      "_source": "workday",
+      "_token": "adobe:wd5:external_experienced",
+      "_content": null
+    }
+  },
+  "a7fd1ae7dd": {
+    "company": "Adobe",
+    "role_type": "tech",
+    "job": {
+      "id": "/job/Noida/Software-Development-Engineer-3_R173715",
+      "title": "Software Development Engineer 3",
+      "location": {
+        "name": "Noida"
+      },
+      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173715",
+      "_source": "workday",
+      "_token": "adobe:wd5:external_experienced",
+      "_content": null
+    }
+  },
+  "c66d76359a": {
+    "company": "Adobe",
+    "role_type": "tech",
+    "job": {
+      "id": "/job/Noida/Software-Development-Engineer-3_R173717",
+      "title": "Software Development Engineer 3",
+      "location": {
+        "name": "Noida"
+      },
+      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173717",
+      "_source": "workday",
+      "_token": "adobe:wd5:external_experienced",
+      "_content": null
     }
   }
 }
