@@ -1,34 +1,4 @@
 {
-  "0dff16aa2e": {
-    "company": "Twilio",
-    "role_type": "tech",
-    "job": {
-      "id": 8319442,
-      "title": "Software Engineer (L1)",
-      "location": {
-        "name": "Remote - India"
-      },
-      "absolute_url": "https://job-boards.greenhouse.io/twilio/jobs/8319442",
-      "_source": "greenhouse",
-      "_token": "twilio",
-      "_content": null
-    }
-  },
-  "d001cb7112": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10605712",
-      "title": "Software Development Engineer, Amazon Business India",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you excited by the challenge of launching new business initiatives for Amazon in India?India Consumer Technology (ICT) team builds products and services that solve unique customer needs in Amazon\u2019s"
-    }
-  },
   "c763b603f8": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1196,6 +1166,36 @@
       "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173717",
       "_source": "workday",
       "_token": "adobe:wd5:external_experienced",
+      "_content": null
+    }
+  },
+  "1d7af8aa05": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10616301",
+      "title": "Software Dev Engineer II, Amazon International Seller Services",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10616301/software-dev-engineer-ii-amazon-international-seller-services",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about building software that operates at massive scale and directly impacts millions of sellers? As a Software Development Engineer II on the Seller Compliance team at Amazon, you will"
+    }
+  },
+  "391c448d86": {
+    "company": "New Relic",
+    "role_type": "tech",
+    "job": {
+      "id": 5395056008,
+      "title": "Software Engineer 2",
+      "location": {
+        "name": "Bangalore, India"
+      },
+      "absolute_url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008",
+      "_source": "greenhouse",
+      "_token": "newrelic",
       "_content": null
     }
   }
