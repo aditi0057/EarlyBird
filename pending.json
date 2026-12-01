@@ -1,49 +1,4 @@
 {
-  "c763b603f8": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10592583",
-      "title": "Software Development Engineer, Trust Sensitive & Content Intelligence",
-      "location": {
-        "name": "Gurugram, Haryana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10592583/software-development-engineer-trust-sensitive-content-intelligence",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "The Trust Sensitive Content Intelligence team owns the Responsible AI platform for Alexa+ worldwide \u2014 building ML-powered infrastructure that keeps content safe across cloud and on-device experiences."
-    }
-  },
-  "6f3fd86a8b": {
-    "company": "Okta",
-    "role_type": "tech",
-    "job": {
-      "id": 8377182,
-      "title": "Demo Engineering Developer",
-      "location": {
-        "name": "Bengaluru, India"
-      },
-      "absolute_url": "https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182",
-      "_source": "greenhouse",
-      "_token": "okta",
-      "_content": null
-    }
-  },
-  "4ea6391aac": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10603416",
-      "title": "Software Development Engineer III, Alexa 3P Experiences, Alexa 3P Experiences",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10603416/software-development-engineer-iii-alexa-3p-experiences-alexa-3p-experiences",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Alexa+ is Amazon's next-generation personal assistant powered by generative AI \u2013 more conversational, smarter, personalized, and built to get things done on any device.The Alexa 3P Experiences team is"
-    }
-  },
   "b11e6bb82b": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1196,6 +1151,51 @@
       "absolute_url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008",
       "_source": "greenhouse",
       "_token": "newrelic",
+      "_content": null
+    }
+  },
+  "d556754175": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10614382",
+      "title": "Software Development Engineer II",
+      "location": {
+        "name": "Chennai, Tamil Nadu, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10614382/software-development-engineer-ii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you an innovative and accomplished professional seeking for a role with a significant impact and growth? Amazon is looking for a dynamic Software Development Engineer to join our core team in the Books"
+    }
+  },
+  "a8871c34e5": {
+    "company": "Adobe",
+    "role_type": "tech",
+    "job": {
+      "id": "/job/Bangalore/Software-Development-Engineer-3_R173822",
+      "title": "Software Development Engineer 3",
+      "location": {
+        "name": "Bangalore"
+      },
+      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822",
+      "_source": "workday",
+      "_token": "adobe:wd5:external_experienced",
+      "_content": null
+    }
+  },
+  "1ef835c171": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138471",
+      "title": "Sr Software Engineer",
+      "location": {
+        "name": "Bangalore, Karnataka, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138471",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
       "_content": null
     }
   }
