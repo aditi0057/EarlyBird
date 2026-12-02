@@ -1,109 +1,4 @@
 {
-  "bbf2208ff0": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10607252",
-      "title": "Software Development Engineer, Last Mile Platform Services, SDE",
-      "location": {
-        "name": "Gurugram, Haryana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10607252/software-development-engineer-last-mile-platform-services-sde",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon's Last Mile Technology team brings new technology to the hardest problems in last mile delivery. We want a top-in-class experience, not only for the customer receiving a package but also for the"
-    }
-  },
-  "948910a067": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10607545",
-      "title": "Software Dev Engineer II , Last Mile Delivery Prdct&Tech",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10607545/software-dev-engineer-ii-last-mile-delivery-prdct-tech",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "We are hiring an experienced Full-Stack Software Development Engineer to join our Tracking team in Hyderabad. This role focuses on building and scaling real-time tracking systems that serve hundreds of"
-    }
-  },
-  "c48b162fb1": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10602100",
-      "title": "Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics",
-      "location": {
-        "name": "Chennai, Tamil Nadu, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "The Data Services team within PDNA (Partner Data And Analytics) builds and operates the Agentic Data Platform that powers Amazon's Selling Partner analytics infrastructure. We serve 900K+ Selling Partners"
-    }
-  },
-  "1be3cfa2de": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10607819",
-      "title": "Software Development Engineer II, Edge Intelli",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10607819/software-development-engineer-ii-edge-intelli",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "The Edge Intelligence team, part of Amazon's Connected Vehicles organization within Last Mile Technology, builds and operates real-time intelligence, perception, and camera/sensor fusion systems that run"
-    }
-  },
-  "32ada5d409": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10607822",
-      "title": "Software Development Engineer, Last Mile Platform Services, SDE",
-      "location": {
-        "name": "Gurugram, Haryana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon's Last Mile Technology team brings new technology to the hardest problems in last mile delivery. We want a top-in-class experience, not only for the customer receiving a package but also for the"
-    }
-  },
-  "1f39052915": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10607547",
-      "title": "Sr. Software Development Engineer, On Road Transporter Experience, Last Mile Delivery Prdct&Tech",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10607547/sr-software-development-engineer-on-road-transporter-experience-last-mile-delivery-prdct-tech",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Come help Amazon create and deploy advanced technologies to deliver packages to the customer's doorstep !"
-    }
-  },
-  "0555003860": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10594150",
-      "title": "Software Development Engineer, Amazon International Seller Services",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10594150/software-development-engineer-amazon-international-seller-services",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon's Seller Compliance team builds mission-critical services that enable millions of sellers worldwide to meet regulatory requirements while growing their business. Our platform handles complex compliance"
-    }
-  },
   "51ac1fbbe3": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1092,111 @@
       "_source": "workday",
       "_token": "blackrock:wd1:BlackRock_Professional",
       "_content": null
+    }
+  },
+  "cce5ae99a9": {
+    "company": "SumoLogic",
+    "role_type": "tech",
+    "job": {
+      "id": 8437035,
+      "title": "Software Engineer II",
+      "location": {
+        "name": "Noida, Uttar Pradesh, India"
+      },
+      "absolute_url": "https://job-boards.greenhouse.io/sumologic/jobs/8437035",
+      "_source": "greenhouse",
+      "_token": "sumologic",
+      "_content": null
+    }
+  },
+  "34bbe42fbd": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10616535",
+      "title": "Software Development Engineer - Contractor, RoW SC Tech",
+      "location": {
+        "name": "Gurugram, Haryana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "We started 7 years back with a mission to \u201ctransform the way India buys and sells, thereby transforming lives\u201d. Not only have we created strong impact in India taking Amazon to a leadership position, but"
+    }
+  },
+  "ceddeb1b64": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10616719",
+      "title": "Software Development II, Core Services OTF Team",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10616719/software-development-ii-core-services-otf-team",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon.com's Risk Management Team has a worldwide reputation as the #1 in eCommerce Fraud Prevention. Trust and Safety of our customers comes first. We thrive on maintaining the highest bar of customer"
+    }
+  },
+  "e0e2e1434a": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10618395",
+      "title": "Software Development Engineer, FinTech General Ledger",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10618395/software-development-engineer-fintech-general-ledger",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about building software that makes a real difference for millions of customers? We are looking for a Software Development Engineer to join our team at Amazon and help design, build,"
+    }
+  },
+  "db94c05684": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10601865",
+      "title": "Software Development Engineer, ESI",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "The Amazon Business team is looking for candidates who are passionate about delivering an amazing experience to our international business customers. We focus on merging the customer experience, selection,"
+    }
+  },
+  "afd5ba57a1": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10596193",
+      "title": "Software Development Engineer, Buyer Fraud Prevention",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Want to join a team that saves tens of millions of dollars per year for Amazon, and uses technology, including machine learning and statistical modeling techniques, data mining and big data analytics,"
+    }
+  },
+  "852492ae7a": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10564097",
+      "title": "Software Development Engineer, FinTech, FinTech, FinCompass",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10564097/software-development-engineer-fintech-fintech-fincompass",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you interested in building high-performance, globally scalable financial systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation? Does"
     }
   }
 }
