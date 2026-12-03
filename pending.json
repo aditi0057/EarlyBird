@@ -1,19 +1,4 @@
 {
-  "51ac1fbbe3": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "3193935",
-      "title": "Software Development Engineer, Amazon Books",
-      "location": {
-        "name": "Chennai, Tamil Nadu, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/3193935/software-development-engineer-amazon-books",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Kindle is a revolutionary reading device and one of the most innovative devices at Amazon. Our Organization is looking for an inventive and technically skilled Software Development Engineer to join"
-    }
-  },
   "40751e15eb": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1182,21 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Are you interested in building high-performance, globally scalable financial systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation? Does"
+    }
+  },
+  "e3422fd56d": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10600480",
+      "title": "Software Development Engineer, Just Walk Out",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "We are hiring a Software Development Engineer II to join an embedded and firmware team in Bangalore that builds software for Just Walk Out's edge devices.You will design and own software that runs on physical"
     }
   }
 }
