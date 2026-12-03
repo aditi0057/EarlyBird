@@ -1,64 +1,4 @@
 {
-  "40751e15eb": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "3203393",
-      "title": "Software Development Engineer - Test II, Alexa Endpoint Experiences",
-      "location": {
-        "name": "Pune, Maharashtra, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/3203393/software-development-engineer-test-ii-alexa-endpoint-experiences",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "We are seeking an innovative and technically skilled Software Development Engineer in Test (SDET) to join our team. The ideal candidate will leverage AI tools and modern automation frameworks to transform"
-    }
-  },
-  "3c38a45feb": {
-    "company": "GitLab",
-    "role_type": "tech",
-    "job": {
-      "id": 8730125002,
-      "title": "Release Engineer, Salesforce",
-      "location": {
-        "name": "Bangalore, India"
-      },
-      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8730125002",
-      "_source": "greenhouse",
-      "_token": "gitlab",
-      "_content": null
-    }
-  },
-  "3d2800562f": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10606051",
-      "title": "Software Development Engineer, ASA",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Retail Business Services (RBS) supports Amazon\u2019s Retail business growth WW through three core tasks. These are (a) Selection, where RBS sources, creates and enrich ASINs to drive GMS growth; (b) Defect"
-    }
-  },
-  "975277d428": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10608163",
-      "title": "Software Development Engineer II, Account Compliance Tech",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10608163/software-development-engineer-ii-account-compliance-tech",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "We are the guardians of the Amazon galaxy. The Account Compliance team strives to ensure that Amazon remains compliant and the cost of being compliant is never the reason where the business or our sellers"
-    }
-  },
   "5904bd2201": {
     "company": "Zscaler",
     "role_type": "tech",
@@ -1197,6 +1137,66 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "We are hiring a Software Development Engineer II to join an embedded and firmware team in Bangalore that builds software for Just Walk Out's edge devices.You will design and own software that runs on physical"
+    }
+  },
+  "a2bc9c9f97": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10619819",
+      "title": "Sr. Software Development Engineer, AB 3P Tech",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10619819/sr-software-development-engineer-ab-3p-tech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "At Amazon Business, we set out every day to innovate and disrupt the status quo. We stand at the intersection of tech and retail in the B2B space developing innovative purchasing and procurement solutions"
+    }
+  },
+  "31a975061e": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10619789",
+      "title": "Software Development Engineer III",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10619789/software-development-engineer-iii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Have you ever ordered a product from Amazon and been amazed by how fast it gets to you? Every day, Amazon engineers are working relentlessly to make sure that the time from Click to Deliver is as short"
+    }
+  },
+  "dabd8398bb": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10615108",
+      "title": "Software Development Engineer II, Prime Benefits",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about transforming the shopping experience for millions of Prime members worldwide? Join Amazon's Benefits, Pricing & Constructs team where you'll build innovative technical solutions"
+    }
+  },
+  "c530836de0": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10598164",
+      "title": "Software Development Engineer III (Level 6), Region Flexibility Migration (RFM) Team ",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10598164/software-development-engineer-iii-level-6-region-flexibility-migration-rfm-team",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "As a Senior Software Development Engineer, you will own the technical direction of critical infrastructure migration and optimization initiatives that enable Amazon's services to operate reliably across"
     }
   }
 }
