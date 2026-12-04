@@ -1,34 +1,4 @@
 {
-  "5904bd2201": {
-    "company": "Zscaler",
-    "role_type": "tech",
-    "job": {
-      "id": 5085027007,
-      "title": "Escalation Engineer - ZTB",
-      "location": {
-        "name": "Bangalore, IND"
-      },
-      "absolute_url": "https://job-boards.greenhouse.io/zscaler/jobs/5085027007",
-      "_source": "greenhouse",
-      "_token": "zscaler",
-      "_content": null
-    }
-  },
-  "c1a1d8eb49": {
-    "company": "MongoDB",
-    "role_type": "tech",
-    "job": {
-      "id": 8205430,
-      "title": "Technical Services Engineer (Weekend working)",
-      "location": {
-        "name": "Bengaluru"
-      },
-      "absolute_url": "https://www.mongodb.com/careers/job/?gh_jid=8205430",
-      "_source": "greenhouse",
-      "_token": "mongodb",
-      "_content": null
-    }
-  },
   "f20fa6f00b": {
     "company": "Samsara",
     "role_type": "tech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "As a Senior Software Development Engineer, you will own the technical direction of critical infrastructure migration and optimization initiatives that enable Amazon's services to operate reliably across"
+    }
+  },
+  "41747d7c18": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10620123",
+      "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Have you ever ordered from Amazon and been amazed at how fast you receive the shipment? Ever wondered how Amazon delivers to customers so fast and on promised time? Every day, Amazon engineers are relentlessly"
+    }
+  },
+  "f491c20f87": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10620122",
+      "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10620122/software-development-engineer-ii-aft-flow-aft-ob-flow",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Have you ever ordered from Amazon and been amazed at how fast you receive the shipment? Ever wondered how Amazon delivers to customers so fast and on promised time? Every day, Amazon engineers are relentlessly"
     }
   }
 }
