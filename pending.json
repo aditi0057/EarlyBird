@@ -1,79 +1,4 @@
 {
-  "f20fa6f00b": {
-    "company": "Samsara",
-    "role_type": "tech",
-    "job": {
-      "id": 8393354,
-      "title": "Business Technology Engineer II",
-      "location": {
-        "name": "Bengaluru - BLR2"
-      },
-      "absolute_url": "https://www.samsara.com/company/careers/roles/8393354?gh_jid=8393354",
-      "_source": "greenhouse",
-      "_token": "samsara",
-      "_content": null
-    }
-  },
-  "1b7716bec4": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10603415",
-      "title": "Software Development Engineer II, Alexa 3P Experiences, Alexa 3P Experiences",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10603415/software-development-engineer-ii-alexa-3p-experiences-alexa-3p-experiences",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Alexa+ is Amazon's next-generation personal assistant powered by generative AI \u2013 more conversational, smarter, personalized, and built to get things done on any device.The Alexa 3P Experiences team is"
-    }
-  },
-  "8546b2ba62": {
-    "company": "SumoLogic",
-    "role_type": "tech",
-    "job": {
-      "id": 8402011,
-      "title": "Software Engineer II",
-      "location": {
-        "name": "Noida , Uttar Pradesh , India"
-      },
-      "absolute_url": "https://job-boards.greenhouse.io/sumologic/jobs/8402011",
-      "_source": "greenhouse",
-      "_token": "sumologic",
-      "_content": null
-    }
-  },
-  "c8a796f269": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10608525",
-      "title": "Sr Software Development Engineer , AWS IoT Fleet Management",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10608525/sr-software-development-engineer-aws-iot-fleet-management",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "AWS IoT is building the infrastructure to deliver AI from the cloud to the physical world. Our Physical AI team is developing services that provision, deploy, monitor, and secure AI software across every"
-    }
-  },
-  "9ee326ac32": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10609500",
-      "title": "Software Development Engineer III, FAI Asset Creation Technology (FACT)",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10609500/software-development-engineer-iii-fai-asset-creation-technology-fact",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about building software that makes a meaningful difference for millions of customers? As a Software Development Engineer II at Amazon, you will own and deliver features across the full"
-    }
-  },
   "e8489ad3ba": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1122,81 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Have you ever ordered from Amazon and been amazed at how fast you receive the shipment? Ever wondered how Amazon delivers to customers so fast and on promised time? Every day, Amazon engineers are relentlessly"
+    }
+  },
+  "383ccef642": {
+    "company": "Rubrik",
+    "role_type": "tech",
+    "job": {
+      "id": 8405589,
+      "title": "Software Engineer - Enterprise Apps",
+      "location": {
+        "name": "Bangalore "
+      },
+      "absolute_url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+      "_source": "greenhouse",
+      "_token": "rubrik",
+      "_content": null
+    }
+  },
+  "15a9315335": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10620731",
+      "title": "Software Development Engineer II, Amazon Business",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "We're seeking a Software Development Engineer to lead and build technical initiatives that will reshape how businesses sell on Amazon. Our team is passionate about learning and building advanced solutions"
+    }
+  },
+  "8c9f7410eb": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10620766",
+      "title": "Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10620766/software-development-engineer-ii-selling-partner-promotions-selling-partner-promotions",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Want to build the applications that millions of Selling Partners rely on every day to create and manage promotions on Amazon? In this role, you will design and deliver full-stack features that power the"
+    }
+  },
+  "085af38787": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10621187",
+      "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Would you like to build highly available, scalable and distributed engineering systems for one of the largest data lakes in Amazon? Does Petabyte scale sound exciting?Spektr is Amazon Ads' exabyte-scale"
+    }
+  },
+  "0b6bdd25c8": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10605152",
+      "title": "Software Development Engineer II, EU Off-Amazon Selection, EU International Technologies (EU INTech)",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10605152/software-development-engineer-ii-eu-off-amazon-selection-eu-international-technologies-eu-intech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Off-Amazon Selection (OAS) aims to make worldwide selection discoverable and shoppable for Amazon customers using large language models and agentic AI. In EU Off-Amazon Selection (EU OAS), we bring OAS"
     }
   }
 }
