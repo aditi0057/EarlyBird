@@ -1,34 +1,4 @@
 {
-  "e8489ad3ba": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10609505",
-      "title": "Software Development Engineer II, FAI Asset Creation Technology (FACT)",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10609505/software-development-engineer-ii-fai-asset-creation-technology-fact",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about building software that makes a meaningful difference for millions of customers? As a Software Development Engineer II at Amazon, you will own and deliver features across the full"
-    }
-  },
-  "e34a79c1ef": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10608894",
-      "title": "SDE II , AWS IoT Fleet Management",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10608894/sde-ii-aws-iot-fleet-management",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "AWS Applied AI Solutions (AAIS) is building toward a future where every business innovates with Amazon AI teammates. To get there, we build AI solutions that improve human capabilities and transform entire"
-    }
-  },
   "a779ffb9bc": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Off-Amazon Selection (OAS) aims to make worldwide selection discoverable and shoppable for Amazon customers using large language models and agentic AI. In EU Off-Amazon Selection (EU OAS), we bring OAS"
+    }
+  },
+  "7d2fa13886": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-Karnataka-India/Software-Engineer_R0138639",
+      "title": "Software Engineer",
+      "location": {
+        "name": "Bangalore, Karnataka, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138639",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "e29e10ab41": {
+    "company": "Capital One",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1",
+      "title": "Distinguished Engineer - AI",
+      "location": {
+        "name": "Bangalore, In"
+      },
+      "absolute_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1",
+      "_source": "workday",
+      "_token": "capitalone:wd12:Capital_One",
+      "_content": null
     }
   }
 }
