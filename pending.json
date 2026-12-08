@@ -1,49 +1,4 @@
 {
-  "cfa99ba428": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10611161",
-      "title": "Software Development Engineer , Shiptech - Transportation Technology & Services",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10611161/software-development-engineer-shiptech-transportation-technology-services",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "At Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. The focus we have on our customers is why we are one of the world\u2019s most beloved brands \u2013 customer obsession"
-    }
-  },
-  "5f00f5346b": {
-    "company": "Meesho",
-    "role_type": "tech",
-    "job": {
-      "id": "b5ae6036-5129-439e-b133-9aefa609eedd",
-      "title": "Software Development Engineer II",
-      "location": {
-        "name": "Bangalore, Karnataka"
-      },
-      "absolute_url": "https://jobs.lever.co/meesho/b5ae6036-5129-439e-b133-9aefa609eedd",
-      "_source": "lever",
-      "_token": "meesho",
-      "_content": "About the Team\nWant to build a platform that lets businesses talk to their customers at scale? Meesho AI Services builds Voice AI that handles thousands of live customer conversations every day, from Meesho's own customer experience operations to enterprise BFSI clients with demanding call-quality needs.\n\u00a0\nWe operate with a strong ownership mindset. Our team moves fast, communicates clearly, and holds a high bar for engineering quality. We work closely with Product, Infra, and Biz. As an SDE-II, you'll work alongside a sharp team solving hard real-time problems at the intersection of telephony, speech, and LLMs.\nAbout the Role\nAs an SDE-II on Meesho AI Services, you'll build and scale the core Voice AI platform behind our voicebot products. You'll own services end-to-end, from design and development to production reliability, and work on real-time problems across telephony, speech recognition, speech synthesis, and LLM orchestration. You'll also build the agent flows for customer use cases yourself, so you see first-hand how the platform performs in real deployments. If you enjoy owning systems that run in production at scale, this role is built for you.\n\u00a0\n\u00a0\n"
-    }
-  },
-  "6d64213e17": {
-    "company": "GitLab",
-    "role_type": "tech",
-    "job": {
-      "id": 8940982002,
-      "title": "Applied AI Engineer, Enterprise AI",
-      "location": {
-        "name": "Bangalore, India"
-      },
-      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
-      "_source": "greenhouse",
-      "_token": "gitlab",
-      "_content": null
-    }
-  },
   "65fa88b030": {
     "company": "CRED",
     "role_type": "fintech",
@@ -1197,6 +1152,51 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "As a Software Development Engineer, you will get the opportunity to own problems end-to-end and work with some of the best minds in Amazon. This role is for a full-stack developer with an emphasis on designing"
+    }
+  },
+  "cf1fd16377": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10623197",
+      "title": "Software Development Engineer II, Account Compliance Tech",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10623197/software-development-engineer-ii-account-compliance-tech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "We are the guardians of the Amazon galaxy. The Account Compliance team strives to ensure that Amazon remains compliant and the cost of being compliant is never the reason where the business or our sellers"
+    }
+  },
+  "028efaece7": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10623362",
+      "title": "Software Development Engineer, Amazon",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "The Amazon Purchase Experience team is seeking a full stack software development engineer with a passion for engineering excellence. We offer you the opportunity to deliver and lead high visibility & high-impact"
+    }
+  },
+  "001ecdd631": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10593557",
+      "title": "Software Dev Engineer II, Minerva",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10593557/software-dev-engineer-ii-minerva",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about using Software Engineering as a way to enable automation, knowledge extraction, and artificial intelligence through the use of Machine Learning, Natural Language Processing, Recommender"
     }
   }
 }
