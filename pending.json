@@ -1,79 +1,4 @@
 {
-  "65fa88b030": {
-    "company": "CRED",
-    "role_type": "fintech",
-    "job": {
-      "id": "913a6616-78c9-4ca3-8c92-67ddea8a80df",
-      "title": "fraud analytics engineer",
-      "location": {
-        "name": "bengaluru"
-      },
-      "absolute_url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
-      "_source": "lever",
-      "_token": "cred",
-      "_content": "what is CRED?\n\u00a0\nCRED is an exclusive community for India\u2019s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior.\u00a0CRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue. a community that constantly strives to become more virtuous in this regard till they finally scale their behavior to create a utopia where being trustworthy is the norm and not the exception.\u00a0to build a community like this requires a community of its own; a community special in its own way, working towards making this vision come true.\u00a0\n\u00a0\nhere\u2019s a thought experiment: what do you get when you put a group of incredibly passionate and driven people and entrust them with the complete freedom to chase down their goals in a completely uninhibited manner? answer: you get something close to what we have at CRED; CRED just has it better.\u00a0\n\u00a0\nhere\u2019s what will be in store for you at CRED once you join as a part of the datascience fraud team:\n\nrole overview\nas a fraud analyst at CRED, you\u2019ll work at the intersection of data, technology and fraud prevention to identify and prevent emerging fraud patterns across products.\nfraud patterns continue to evolve, making it important to identify and address emerging risks and vulnerabilities. you\u2019ll think like an adversary -analyse data and system behaviour, spot unusual patterns and vulnerabilities, and work closely with data science, product and engineering teams to build practical solutions that prevent fraud.\nthis is a hands-on problem-solving role. you don\u2019t need to be a fraud expert or a deep ml specialist. what matters is strong analytical and coding fundamentals, curiosity, and the ability to approach problems from first principles.\n"
-    }
-  },
-  "815163953b": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10611480",
-      "title": "Software Development Engineer II, Grocery In-store",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10611480/software-development-engineer-ii-grocery-in-store",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon is seeking a talented Software Development Engineer to join our Grocery In-store Technology team. In this role, you'll build innovative solutions that revolutionize the physical retail shopping"
-    }
-  },
-  "b239f68ea7": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10607570",
-      "title": "Software Development Engineer, Last Mile Platform Services, SDE",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Would you like to build impactful mobile software building blocks that empowers hundreds of engineers build and ship new delightful features every day? Our team is responsible for creating the best delivery"
-    }
-  },
-  "e264da536b": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10611676",
-      "title": "Software Development Engineer II, ICON",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10611676/software-development-engineer-ii-icon",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "About the roleAs an SDE II, you'll own the design and delivery of features and services that solve ambiguous customer problems at Amazon scale. You'll work mostly on your own and make sound technical trade-offs"
-    }
-  },
-  "676ff5dfbc": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10609449",
-      "title": "Software Development Engineer II, Featured Merchant Algorithm",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10609449/software-development-engineer-ii-featured-merchant-algorithm",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Do you ever struggle to explain your work? How's this: \"Do you shop at Amazon? Do you know that box that says 'Add to Cart' and shows a price? Our team owns the model which picks that offer and the customer"
-    }
-  },
   "6e8d99576a": {
     "company": "BlackRock",
     "role_type": "fintech",
@@ -1197,6 +1122,81 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Are you passionate about using Software Engineering as a way to enable automation, knowledge extraction, and artificial intelligence through the use of Machine Learning, Natural Language Processing, Recommender"
+    }
+  },
+  "b1cc85e1c1": {
+    "company": "MongoDB",
+    "role_type": "tech",
+    "job": {
+      "id": 8415284,
+      "title": "Software Engineer 3",
+      "location": {
+        "name": "Gurugram"
+      },
+      "absolute_url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+      "_source": "greenhouse",
+      "_token": "mongodb",
+      "_content": null
+    }
+  },
+  "bfee5b45e4": {
+    "company": "GitLab",
+    "role_type": "tech",
+    "job": {
+      "id": 8970804002,
+      "title": "Quality Assurance Engineer",
+      "location": {
+        "name": "Bangalore, India"
+      },
+      "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+      "_source": "greenhouse",
+      "_token": "gitlab",
+      "_content": null
+    }
+  },
+  "6190527620": {
+    "company": "Zeta",
+    "role_type": "fintech",
+    "job": {
+      "id": "4348c6d2-1d2e-487e-ba16-ea48881de935",
+      "title": "Site Reliability Engineer- II",
+      "location": {
+        "name": "Mumbai"
+      },
+      "absolute_url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935",
+      "_source": "lever",
+      "_token": "zeta",
+      "_content": "About us\n\u00a0\nBuild the future of banking.\n\u00a0\nZeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences.\u00a0Our impact runs at real-world scale. Today, over 25 million cards are live on Zeta-powered platforms across 7 countries, supported by a passionate team of 1,700+ Zetanauts across India, the US, EMEA, and Asia. Backed by SoftBank Vision Fund, Mastercard, and other reputed strategic investors, we reached a valuation of $2 billion in 2025.\n\u00a0\nOur focus is on establishing product lines that focus on key outcomes by addressing real customer pain points, modernizing legacy systems, and strengthening core fundamentals. As a result, our systems and platforms support a wide range of banking and payments capabilities, including:\n\u00a0\n1. Tachyon, our cloud-native banking stack built for population-scale systems\n2. Cipher, our unified authentication platform for secure, high-volume banking environments\n3. Digital Credit as a Service, enabling banks to launch credit lines on UPI\n4. Elena, our intelligent and conversational AI platform for banking\n5. Pixel, India\u2019s first digital-native credit card, launched in partnership with HDFC Bank, for whom we also revamped their PayZapp mobile app: Winner of the Celent Model Bank Award for Payments Innovation 2024\n6. Sparrow, the leading card experience for non-prime cardholders in the US\n\u2026and more across cards, payments, lending, and core banking.\n\u00a0\nWe are an engineering-first organization that values ownership, bias for action, and long-term thinking. Together, we solve some of the hardest problems in banking tech. Our culture is built around trust, collaboration, and creating the conditions for you to drive impact proportionate to your potential. Reinforcing our commitment to creating an inclusive and supportive workplace, we have been consistently recognized as a Great Place to Work. If you want to build cutting-edge banking tech that enables banks to serve millions reliably, securely, and at a population scale, Zeta is your playground.\n\u00a0\nIf you would like to learn more about how we have grown and evolved over the years, watch our journey here. You can also explore our website and follow us on LinkedIn, Instagram,YouTube, and X.\n\u00a0\n\u00a0\n\u00a0\n"
+    }
+  },
+  "6747e7b52a": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10624127",
+      "title": "Software Development Engineer",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10624127/software-development-engineer",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon Customer Service supports customers around the world through one of the world\u2019s largest and most diverse customer service workforces. As AI fundamentally changes how customer service work is performed,"
+    }
+  },
+  "8f11128730": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10609445",
+      "title": "Software Development Engineer II",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10609445/software-development-engineer-ii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Sales Abuse Prevention (SAP) vision is to make Amazon the safest and most trustworthy store for our buyers, brands, and selling partners. Integrity in our store is self-evident, abuse is deterred by ensuring"
     }
   }
 }
