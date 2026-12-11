@@ -1,64 +1,4 @@
 {
-  "16cd8eed21": {
-    "company": "Zscaler",
-    "role_type": "tech",
-    "job": {
-      "id": 5271549007,
-      "title": "Sr Production Engineer (SRE / Dev-Python)",
-      "location": {
-        "name": "Bangalore, IND"
-      },
-      "absolute_url": "https://job-boards.greenhouse.io/zscaler/jobs/5271549007",
-      "_source": "greenhouse",
-      "_token": "zscaler",
-      "_content": null
-    }
-  },
-  "1b3db62d16": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10613775",
-      "title": "Software Development Engineer",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10613775/software-development-engineer",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon's International Seller Services (ISS) org  is seeking a Software Development Engineer to be part of an engineering team working on innovative  products and tools to help Account Managers (AMs)."
-    }
-  },
-  "ce5c490279": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10613545",
-      "title": "Software Development Engineer II",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10613545/software-development-engineer-ii",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Shape the future of ACD Lifecycle as the senior engineer who leads its design and architecture. Join the BLR team to build large-scale distributed systems from the ground up and set the technical direction"
-    }
-  },
-  "03bf039777": {
-    "company": "Rubrik",
-    "role_type": "tech",
-    "job": {
-      "id": 8413157,
-      "title": "Software Engineer (UI) - Winter Intern",
-      "location": {
-        "name": "Bangalore"
-      },
-      "absolute_url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-      "_source": "greenhouse",
-      "_token": "rubrik",
-      "_content": null
-    }
-  },
   "93bad2c069": {
     "company": "Fampay",
     "role_type": "fintech",
@@ -1197,6 +1137,66 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Are you passionate about building automated solutions that ensure software quality at scale? We are looking for a Software Development Engineer in Test to join our team at Amazon and help shape how we"
+    }
+  },
+  "6e391e928c": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10626653",
+      "title": "Software Development Engineer II, EU INTech PGX",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "The EU International Technology (EU INTech) charter for Partner Growth and Experiences (PGX) is established to deliver coherent and personalised experiences for Selling Partners (SP) and Amazon teams,"
+    }
+  },
+  "9c895223b9": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10624515",
+      "title": "Software Development Engineer, Amazon Time & Pay Innovation",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon Time & Pay Innovation (T&PA) organisation is looking for Software Development Engineers who enjoy working in a green field environment building large-scale intelligent products and services that"
+    }
+  },
+  "22fb2a604b": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10590906",
+      "title": "Software Development Engineer, RBS Tech",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you excited about building the future of Retail Automation powered by Generative AI?Retail Business Services (RBS) supports Amazon's Retail business growth WW through three core tasks. These are (a)"
+    }
+  },
+  "6db842bda8": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "3187761",
+      "title": "Software Development Engineer",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/3187761/software-development-engineer",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about working with Amazon-scale systems, solving critical engineering problems, and delivering mission critical solutions? Does the idea of building end-to-end financial solutions that"
     }
   }
 }
