@@ -1,64 +1,4 @@
 {
-  "399b7fc522": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10612630",
-      "title": "Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE",
-      "location": {
-        "name": "Gurugram, Haryana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon's Last Mile Technology team brings new technology to the hardest problems in last mile delivery. We want a top-in-class experience, not only for the customer receiving a package but also for the"
-    }
-  },
-  "86efe36450": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10612911",
-      "title": "Software Development Engineer, Finance Technology, FinTech TAX",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you interested in building high-performance, globally scalable Financial systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation leveraging"
-    }
-  },
-  "464c17f405": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10586505",
-      "title": "Software Development Engineer, Alexa LLM Inference, Capacity, & Efficiency",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10586505/software-development-engineer-alexa-llm-inference-capacity-efficiency",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about building infrastructure that powers AI at scale? Do you want to work on systems that serve millions of Alexa customers every day? The Alexa LLM Inference, Capacity, & Efficiency"
-    }
-  },
-  "f03112cc95": {
-    "company": "Zscaler",
-    "role_type": "tech",
-    "job": {
-      "id": 5271559007,
-      "title": "Production Engineer (SRE/Dev - Python)",
-      "location": {
-        "name": "Bangalore, IND"
-      },
-      "absolute_url": "https://job-boards.greenhouse.io/zscaler/jobs/5271559007",
-      "_source": "greenhouse",
-      "_token": "zscaler",
-      "_content": null
-    }
-  },
   "16cd8eed21": {
     "company": "Zscaler",
     "role_type": "tech",
@@ -1197,6 +1137,66 @@
       "_source": "greenhouse",
       "_token": "twilio",
       "_content": null
+    }
+  },
+  "4d2464f091": {
+    "company": "Databricks",
+    "role_type": "data",
+    "job": {
+      "id": 8878949002,
+      "title": "Evergreen - AI Engineer, AI FDE",
+      "location": {
+        "name": "Mumbai, India"
+      },
+      "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+      "_source": "greenhouse",
+      "_token": "databricks",
+      "_content": null
+    }
+  },
+  "7f1e9db6d8": {
+    "company": "Databricks",
+    "role_type": "data",
+    "job": {
+      "id": 8878948002,
+      "title": "Evergreen - AI Engineer, AI FDE",
+      "location": {
+        "name": "Bengaluru, India"
+      },
+      "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+      "_source": "greenhouse",
+      "_token": "databricks",
+      "_content": null
+    }
+  },
+  "b0d4b7be2f": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10626645",
+      "title": "Software Development Engineer II, EU INTech PGX",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about writing code that makes an impact? Do you enjoy building software that serves millions of customers? At Amazon, Software Development Engineers (SDEs) tackle meaningful technical"
+    }
+  },
+  "0231243ccc": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10626644",
+      "title": "Software Development Engineer in Test II, Amazon Prime Core Services",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about building automated solutions that ensure software quality at scale? We are looking for a Software Development Engineer in Test to join our team at Amazon and help shape how we"
     }
   }
 }
