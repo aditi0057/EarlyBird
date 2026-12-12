@@ -1,19 +1,4 @@
 {
-  "bd212934fe": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10575745",
-      "title": "Software Dev Engineer II",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10575745/software-dev-engineer-ii",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Customer Service handles hundreds of millions of customer contacts each year across every Amazon business. Our Associate Experience Technology (AE-Tech) organization owns the products, platforms,"
-    }
-  },
   "a09e922e67": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1182,21 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Amazon\u2019s Selection Monitoring team is responsible for making the biggest catalog on the planet even bigger. Our systems process billions of products to algorithmically find products not already sold on"
+    }
+  },
+  "3add9e94aa": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10375342",
+      "title": "Software Development Engineer, Sidewalk Cloud, Sidewalk Cloud",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10375342/software-development-engineer-sidewalk-cloud-sidewalk-cloud",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Ring is looking for Software development Engineer to join our growing Sidewalk Cloud services team and help build a nationwide community network that will enable connectivity for millions of IOT devices."
     }
   }
 }
