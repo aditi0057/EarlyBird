@@ -1,34 +1,4 @@
 {
-  "93bad2c069": {
-    "company": "Fampay",
-    "role_type": "fintech",
-    "job": {
-      "id": "cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-      "title": "Backend Engineering Intern",
-      "location": {
-        "name": "Bengaluru"
-      },
-      "absolute_url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-      "_source": "lever",
-      "_token": "fampay",
-      "_content": "About this Role\n\nWe've got your back if you've got ours!\n\nWe take our internship program very seriously and hope to get our future team members from among our interns. You can take up as challenging a work as you are capable of. Our backend team is very strong, and you will get to learn a lot while helping us advance our backend systems.\n\nWe are looking for interns of the 1st order, those who get a rush from creating things from scratch and take pleasure in watching users try to tear it apart through sheer volume and strange, unthinkable use cases. And when it breaks, you are to the Fam's rescue! Make everything smooth, secure, and stronger than ever! If you inhale resilience and exhale code, apply now!\n\nNote: This is an onsite internship at Fam HQ, Bangalore.\n\nCurious to know about FamPay's tech stack? Click here to know what makes and keeps FamPay running!\n"
-    }
-  },
-  "b75a6829de": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10577073",
-      "title": "Software Dev Engineer II",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10577073/software-dev-engineer-ii",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Customer Service handles hundreds of millions of customer contacts each year across every Amazon business. Our Associate Experience Technology (AE-Tech) organization owns the products, platforms,"
-    }
-  },
   "bd212934fe": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Are you passionate about working with Amazon-scale systems, solving critical engineering problems, and delivering mission critical solutions? Does the idea of building end-to-end financial solutions that"
+    }
+  },
+  "b4c722f36a": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10627395",
+      "title": "Software Development Engineer II, Amazon Quick Data",
+      "location": {
+        "name": "Chennai, Tamil Nadu, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10627395/software-development-engineer-ii-amazon-quick-data",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you interested in working for AWS in the Generative AI domain? Are you curious in learning new technologies and passionate in designing and developing scalable solutions? Then, this is the right opportunity"
+    }
+  },
+  "eae396d6af": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "3172711",
+      "title": "Software Development Engineer II, Amazon",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/3172711/software-development-engineer-ii-amazon",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon\u2019s Selection Monitoring team is responsible for making the biggest catalog on the planet even bigger. Our systems process billions of products to algorithmically find products not already sold on"
     }
   }
 }
