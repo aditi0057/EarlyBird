@@ -1,79 +1,4 @@
 {
-  "3e9b2b6dd7": {
-    "company": "Meesho",
-    "role_type": "tech",
-    "job": {
-      "id": "9ae5ca62-3b5f-4bc4-9986-5c475f597223",
-      "title": "Software Engineer II \u2014 Backend (Kirana Club)",
-      "location": {
-        "name": "Bangalore, Karnataka"
-      },
-      "absolute_url": "https://jobs.lever.co/meesho/9ae5ca62-3b5f-4bc4-9986-5c475f597223",
-      "_source": "lever",
-      "_token": "meesho",
-      "_content": "About the Team\nWe're a small engineering team, so scope is wide and ownership is real. You'll ship to production in your first week, and every\u00a0week after that.\n\nEvery engineering role here is back-end-leaning fullstack. Most of your time goes into services, data models and APIs, but you\u00a0own your work all the way to the screen \u2014 and the screen should look like someone cared. If frontend hasn't been your main\u00a0thing, that gap is far smaller than it used to be.\n\nWhat we can't teach is taste: the sense of what a good interface feels like, and\u00a0the instinct to notice when something is confusing, slow or ugly before a user has to tell you.\n\nEveryone here writes code with LLMs \u2014 Claude Code, Codex, Cursor, whatever works, on the paid tier, and we don't count\u00a0tokens. Producing code is cheap now, so what we hire for is judgment, verification, specification and taste. One hard rule: you\u00a0own every line you ship, whether you typed it or not. \"The model wrote it\" is not an explanation in code review, in a\u00a0postmortem, or in a design discussion.\n\nAbout the Role\n Join us in building technology for the next generation of retail commerce. You will work on real-world product and platform\u00a0problems, partnering closely with product, business, and operations teams.\n\n\n"
-    }
-  },
-  "01e99f231c": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10615779",
-      "title": "Sr. Software Dev Engineer, Amazon Freight ",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10615779/sr-software-dev-engineer-amazon-freight",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Freight is building an innovative transportation network with the vision of redefining shipping for its customers. As our Less-Than-Truckload (LTL) and Truckload (TL) business continues to grow,"
-    }
-  },
-  "f11c8de129": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10615778",
-      "title": "Sr. Software Dev Engineer, Amazon Freight ",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10615778/sr-software-dev-engineer-amazon-freight",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Freight is building an innovative transportation network with the vision of redefining shipping for its customers. As our Less-Than-Truckload (LTL) and Truckload (TL) business continues to grow,"
-    }
-  },
-  "c5ad6162c4": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10607560",
-      "title": "Software Development Engineer II, Prime Video Sports",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10607560/software-development-engineer-ii-prime-video-sports",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Prime Video is reimagining the live streaming experience, combining high-quality video delivery with interactive features across some of the world's most popular sports properties. We're looking for a"
-    }
-  },
-  "3000bf2268": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10616176",
-      "title": "Software Development Engineer III",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "At Amazon, the Leadership Principle \"Strive to be Earth\u2019s Best Employer\" challenges us to create a safer, more productive, higher-performing, diverse, and just work environment. It reinforces the operating"
-    }
-  },
   "c3cebbb378": {
     "company": "Adobe",
     "role_type": "tech",
@@ -1197,6 +1122,81 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Amazon is one of the largest employers on the planet with hundreds of thousands of employees across the globe. Come join us in our journey to deliver solutions for one of the most complex domains in People"
+    }
+  },
+  "55e97f2a9e": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10627794",
+      "title": "SDE I Intern, Amazon University Talent Acquisition",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Software Development Engineer 6 months Internship \u2013 2027 (In-Person)IntroductionAt Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. The intense focus we have"
+    }
+  },
+  "2b6160ce8d": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10626634",
+      "title": "SDE II, AFFS, Amazon",
+      "location": {
+        "name": "Pune, Maharashtra, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10626634/sde-ii-affs-amazon",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon Financials Foundation Services (AFFS), a division within Amazon\u2019s eCommerce Services Organization (eCS) is leading innovation in business systems integration and defining the future of financial"
+    }
+  },
+  "21f95d07db": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10628058",
+      "title": "Software Development Engineer II",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10628058/software-development-engineer-ii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Shape the future of ACD Lifecycle as the senior engineer who leads its design and architecture. Join the BLR team to build large-scale distributed systems from the ground up and set the technical direction"
+    }
+  },
+  "4f75dfa967": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10615107",
+      "title": "Software Development Engineer II, Prime Benefits",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10615107/software-development-engineer-ii-prime-benefits",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about transforming the shopping experience for millions of Prime members worldwide? Join Amazon's Benefits, Pricing & Constructs team where you'll build innovative technical solutions"
+    }
+  },
+  "f8584ccac2": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10624826",
+      "title": "Sr. Software Dev Engineer, Amazon Business",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10624826/sr-software-dev-engineer-amazon-business",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Come be a part of Amazon Business, a rapidly expanding $35 billion-dollar global business where we're building solutions that disrupt the status quo. We set out every day to innovate and create innovative"
     }
   }
 }
