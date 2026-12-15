@@ -1,34 +1,4 @@
 {
-  "c3cebbb378": {
-    "company": "Adobe",
-    "role_type": "tech",
-    "job": {
-      "id": "/job/Noida/Software-Development-Engineer-3_R173673",
-      "title": "Software Development Engineer 3",
-      "location": {
-        "name": "Noida"
-      },
-      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
-      "_source": "workday",
-      "_token": "adobe:wd5:external_experienced",
-      "_content": null
-    }
-  },
-  "a7fd1ae7dd": {
-    "company": "Adobe",
-    "role_type": "tech",
-    "job": {
-      "id": "/job/Noida/Software-Development-Engineer-3_R173715",
-      "title": "Software Development Engineer 3",
-      "location": {
-        "name": "Noida"
-      },
-      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173715",
-      "_source": "workday",
-      "_token": "adobe:wd5:external_experienced",
-      "_content": null
-    }
-  },
   "c66d76359a": {
     "company": "Adobe",
     "role_type": "tech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Come be a part of Amazon Business, a rapidly expanding $35 billion-dollar global business where we're building solutions that disrupt the status quo. We set out every day to innovate and create innovative"
+    }
+  },
+  "a05b2b136c": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10618709",
+      "title": "Software Development Engineer, Prime Video - Linear Experience",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Prime Video Sports & Linear powers live sports, FAST channels, news, and linear offerings across 18 territories and over 2,500 stations\u2014and we're just getting started. With linear streaming projected to"
+    }
+  },
+  "79866d19b4": {
+    "company": "HighRadius",
+    "role_type": "fintech",
+    "job": {
+      "id": 8026167003,
+      "title": "Cyber Security Engineer II",
+      "location": {
+        "name": "Hyderabad, Telangana, India"
+      },
+      "absolute_url": "https://www.highradius.com/about/careers-list/?gh_jid=8026167003",
+      "_source": "greenhouse",
+      "_token": "highradius",
+      "_content": null
     }
   }
 }
