@@ -1,34 +1,4 @@
 {
-  "963be4436f": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10617178",
-      "title": "Software Development Engineer II, FinTech",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10617178/software-development-engineer-ii-fintech",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about simplifying complex problems? Do you like finding patterns and inventing new ways to push the boundaries of the current possibilities? Interested in building high-performance,"
-    }
-  },
-  "0527f5ef3a": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10612742",
-      "title": "SDE II, Seller Fulfillment Technology (International FBA Team)",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10612742/sde-ii-seller-fulfillment-technology-international-fba-team",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Build the software that's reinventing Fulfillment by Amazon (FBA) across an entire continent. We're transforming FBA in Europe from a fragmented, country-by-country operation into a single, unified European"
-    }
-  },
   "6b55ba01a3": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Are you interested in building high-performance, globally scalable systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation? Does the prospect"
+    }
+  },
+  "c22df7f5e2": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10629799",
+      "title": "Software Development Engineer II, Timehub Pay Extract",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon Time & Pay Innovation (T&PA) organisation is looking for Software Development Engineers who enjoy working in a green field environment building large-scale intelligent products and services that"
+    }
+  },
+  "5e536c5b55": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10631343",
+      "title": "Software Development Engineer, Advertising Trust, Advertising Trust Tech",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Have you ever been shown an irrelevant ad? How about and an embarrassing one with a child or parent watching? Here, you can help us be part of Amazon's solution to ensuring you and millions of customer"
     }
   }
 }
