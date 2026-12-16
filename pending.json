@@ -1,34 +1,4 @@
 {
-  "1ef835c171": {
-    "company": "PayPal",
-    "role_type": "fintech",
-    "job": {
-      "id": "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138471",
-      "title": "Sr Software Engineer",
-      "location": {
-        "name": "Bangalore, Karnataka, India"
-      },
-      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138471",
-      "_source": "workday",
-      "_token": "paypal:wd1:jobs",
-      "_content": null
-    }
-  },
-  "3c9f0c9fb6": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10617521",
-      "title": "Software Development Engineer II, AB ESI",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10617521/software-development-engineer-ii-ab-esi",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about building software that impacts millions of customers? We are looking for a Software Development Engineer to join our team at Amazon and help design, build, and deliver solutions"
-    }
-  },
   "cfbd8c5485": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Come be a part of Amazon Business, a rapidly expanding $35 billion-dollar global business where we're building solutions that disrupt the status quo. We set out every day to create purchasing and procurement"
+    }
+  },
+  "51e0d5d713": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10630588",
+      "title": "Software Development Engineer III, FireTV",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you a seasoned software engineer who thrives on solving complex technical challenges and building systems that operate at massive scale? Amazon is looking for a Software Development Engineer III to"
+    }
+  },
+  "18ee9ddb7c": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10630587",
+      "title": "Machine Learning Engineer II, Enki",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Do you enjoy building the systems that take machine learning models from experimentation to production? International Technology (EU INTech) is looking for a Software Development Engineer II, focused on"
     }
   }
 }
