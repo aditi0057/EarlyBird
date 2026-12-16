@@ -1,34 +1,4 @@
 {
-  "cfbd8c5485": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10617363",
-      "title": "SDE III, GT Foundation",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10617363/sde-iii-gt-foundation",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "We are seeking a Senior Software Development Engineer to lead software development on the Export Navigator team (ExNav), part of Amazon Global Selling Foundations Technology. Amazon Global Selling enables"
-    }
-  },
-  "69512f1d7b": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10617926",
-      "title": "Software Development Engineer II, Featured Merchant Algorithm",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10617926/software-development-engineer-ii-featured-merchant-algorithm",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Do you ever struggle to explain your work? How's this: \"Do you shop at Amazon? Do you know that box that says 'Add to Cart' and shows a price? Our team owns the model which picks that offer and the customer"
-    }
-  },
   "963be4436f": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Do you enjoy building the systems that take machine learning models from experimentation to production? International Technology (EU INTech) is looking for a Software Development Engineer II, focused on"
+    }
+  },
+  "f263cec8c7": {
+    "company": "Snowflake",
+    "role_type": "data",
+    "job": {
+      "id": "41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+      "title": "Cloud DevOps Engineer",
+      "location": {
+        "name": "IN-Pune"
+      },
+      "absolute_url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67",
+      "_source": "ashby",
+      "_token": "snowflake",
+      "_content": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset \u2014 who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\n\nWe are hiring a Cloud DevOps Engineer to own the administration, automation, integration and security of our enterprise collaboration and identity platforms, including Okta, Google Workspace, Slack and PagerDuty. You'll drive identity lifecycle automation, SaaS integrations and DevOps practices in a fast-paced, cloud-first environment.\n\n\n\n\nAS A CLOUD DEVOPS ENGINEER AT SNOWFLAKE, YOU WILL:\n\n - Administer and optimise Okta, Google Workspace, Slack and PagerDuty.\n\n - Manage identity lifecycle processes, including onboarding, offboarding, role changes, access reviews, and provisioning and deprovisioning (SCIM and non-SCIM).\n\n - Configure and maintain SSO (SAML, OAuth, OIDC), MFA, RBAC and access governance controls.\n\n - Carry out security remediation by resolving audit findings, misconfigurations and compliance gaps across SaaS platforms.\n\n - Build end-to-end automation tools and integration frameworks for scalable SaaS onboarding into Okta.\n\n - Develop automation using Python, PowerShell or Bash, along with REST APIs, SDKs and webhooks.\n\n - Apply DevOps practices, including CI/CD, Git workflows, configuration management, monitoring and continuous improvement.\n\n - Integrate collaboration tools with enterprise systems such as ServiceNow ITSM.\n\n - Design lightweight services or middleware, including serverless architectures such as AWS Lambda, for event-driven automation.\n\n - Configure centralised control systems, such as MCP servers, to improve governance and observability.\n\n - Troubleshoot authentication, provisioning and integration issues.\n\n - Maintain documentation, runbooks and architecture diagrams.\n\n - Collaborate with Security, Compliance, Engineering and IT teams.\n\n - Participate in incident management and production support.\n\n - Bring an AI-first mindset by identifying opportunities for intelligent automation and workflow optimisation.\n\n\nOUR IDEAL CLOUD DEVOPS ENGINEER WILL HAVE:\n\n - A BS or MS in Computer Science, or equivalent practical experience.\n\n - 1+ years of experience working with identity or SaaS platforms.\n\n - Hands-on experience with identity and collaboration platforms such as Okta, Google Workspace, Slack or PagerDuty.\n\n - Scripting or programming experience in Python, PowerShell or Bash.\n\n - Strong software engineering fundamentals, coding skills and knowledge of software development best practices.\n\n - The ability to troubleshoot and resolve complex technical issues.\n\n - Effective communication and collaboration skills.\n\n - The ability to manage your own work, drive projects to success and solve challenging problems.\n\n - Familiarity with AI-powered observability, AIOps, intelligent incident management and automated root cause analysis.\n\nSnowflake is growing fast, and we're scaling our team to help enable and accelerate our growth. We're looking for people who share our values, challenge ordinary thinking and push the pace of innovation, while building a future for themselves and Snowflake.\n\nSnowflake is growing fast, and we\u2019re scaling our team to help enable and accelerate our growth. We are looking for people who share our values, challenge ordinary thinking, and push the pace of innovation while building a future for themselves and Snowflake.\n\nHow do you want to make your impact?\n\nFor jobs located in the United States, please visit the job posting on the Snowflake Careers Site for salary and benefits information: careers.snowflake.com http://careers.snowflake.com"
+    }
+  },
+  "da66853c73": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10630743",
+      "title": "Software Dev Engineer II, UTR Tech",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10630743/software-dev-engineer-ii-utr-tech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you interested in building high-performance, globally scalable systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation? Does the prospect"
     }
   }
 }
