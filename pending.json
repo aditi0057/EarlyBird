@@ -1,34 +1,4 @@
 {
-  "6b55ba01a3": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10612729",
-      "title": "SDE II, Seller Fulfillment Technology (International FBA Team)",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10612729/sde-ii-seller-fulfillment-technology-international-fba-team",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Build the software that's reinventing Fulfillment by Amazon (FBA) across an entire continent. We're transforming FBA in Europe from a fragmented, country-by-country operation into a single, unified European"
-    }
-  },
-  "f8e1425c2d": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10612719",
-      "title": "SDE II, Seller Fulfillment Technology (International FBA Team)",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10612719/sde-ii-seller-fulfillment-technology-international-fba-team",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Build the software that's reinventing Fulfillment by Amazon (FBA) across an entire continent. We're transforming FBA in Europe from a fragmented, country-by-country operation into a single, unified European"
-    }
-  },
   "25b3608654": {
     "company": "BlackRock",
     "role_type": "fintech",
@@ -1197,6 +1167,36 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Have you ever been shown an irrelevant ad? How about and an embarrassing one with a child or parent watching? Here, you can help us be part of Amazon's solution to ensuring you and millions of customer"
+    }
+  },
+  "c7d6d1da86": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10631614",
+      "title": "SDE II, Global Trade Foundations, Global Trade",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10631614/sde-ii-global-trade-foundations-global-trade",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you excited about building distributed systems with really challenging mix of requirements on availability, latency and consistency? Are you someone who enjoys the challenge of figuring out scalable"
+    }
+  },
+  "d351c7a1f3": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10594154",
+      "title": "Software Development Engineer II, Builder Foundations GRID",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10594154/software-development-engineer-ii-builder-foundations-grid",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Join Amazon's orchestration engineering team! We're seeking a Software Development Engineer II to contribute to the Center of Excellence for Orchestration (ORCA), part of the Managed Compute Runtimes (MCR)"
     }
   }
 }
