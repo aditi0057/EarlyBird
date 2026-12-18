@@ -1,49 +1,4 @@
 {
-  "db94c05684": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10601865",
-      "title": "Software Development Engineer, ESI",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "The Amazon Business team is looking for candidates who are passionate about delivering an amazing experience to our international business customers. We focus on merging the customer experience, selection,"
-    }
-  },
-  "afd5ba57a1": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10596193",
-      "title": "Software Development Engineer, Buyer Fraud Prevention",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Want to join a team that saves tens of millions of dollars per year for Amazon, and uses technology, including machine learning and statistical modeling techniques, data mining and big data analytics,"
-    }
-  },
-  "852492ae7a": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10564097",
-      "title": "Software Development Engineer, FinTech, FinTech, FinCompass",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10564097/software-development-engineer-fintech-fintech-fincompass",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you interested in building high-performance, globally scalable financial systems that support Amazon's current and future growth? Are you seeking an environment where you can drive innovation? Does"
-    }
-  },
   "e3422fd56d": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1152,51 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "We seek an SDE II with strong technical acumen, a proven track record in engineering large-scale software systems, and a fervor for tackling complex challenges. This position calls for a candidate who"
+    }
+  },
+  "1b67c6d524": {
+    "company": "MongoDB",
+    "role_type": "tech",
+    "job": {
+      "id": 8431899,
+      "title": "Technical Services Engineer",
+      "location": {
+        "name": "Bengaluru; Gurugram"
+      },
+      "absolute_url": "https://www.mongodb.com/careers/job/?gh_jid=8431899",
+      "_source": "greenhouse",
+      "_token": "mongodb",
+      "_content": null
+    }
+  },
+  "788b836c78": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10633418",
+      "title": "Software Development Engineer, Alexa Endpoint Experiences",
+      "location": {
+        "name": "Pune, Maharashtra, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Voice-driven AI combined with engaging Visual Experiences are an exciting reality.Successful candidates will be able to lead by example, balancing their technical depth with customer focused acumen to"
+    }
+  },
+  "75700ea1de": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10632079",
+      "title": "Software Development Engineer, ESI",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "The Amazon Business team is looking for candidates who are passionate about delivering an amazing experience to our international business customers. We focus on merging the customer experience, selection,"
     }
   }
 }
