@@ -1,139 +1,4 @@
 {
-  "e3422fd56d": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10600480",
-      "title": "Software Development Engineer, Just Walk Out",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "We are hiring a Software Development Engineer II to join an embedded and firmware team in Bangalore that builds software for Just Walk Out's edge devices.You will design and own software that runs on physical"
-    }
-  },
-  "a2bc9c9f97": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10619819",
-      "title": "Sr. Software Development Engineer, AB 3P Tech",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10619819/sr-software-development-engineer-ab-3p-tech",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "At Amazon Business, we set out every day to innovate and disrupt the status quo. We stand at the intersection of tech and retail in the B2B space developing innovative purchasing and procurement solutions"
-    }
-  },
-  "31a975061e": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10619789",
-      "title": "Software Development Engineer III",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10619789/software-development-engineer-iii",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Have you ever ordered a product from Amazon and been amazed by how fast it gets to you? Every day, Amazon engineers are working relentlessly to make sure that the time from Click to Deliver is as short"
-    }
-  },
-  "dabd8398bb": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10615108",
-      "title": "Software Development Engineer II, Prime Benefits",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about transforming the shopping experience for millions of Prime members worldwide? Join Amazon's Benefits, Pricing & Constructs team where you'll build innovative technical solutions"
-    }
-  },
-  "c530836de0": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10598164",
-      "title": "Software Development Engineer III (Level 6), Region Flexibility Migration (RFM) Team ",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10598164/software-development-engineer-iii-level-6-region-flexibility-migration-rfm-team",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "As a Senior Software Development Engineer, you will own the technical direction of critical infrastructure migration and optimization initiatives that enable Amazon's services to operate reliably across"
-    }
-  },
-  "41747d7c18": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10620123",
-      "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Have you ever ordered from Amazon and been amazed at how fast you receive the shipment? Ever wondered how Amazon delivers to customers so fast and on promised time? Every day, Amazon engineers are relentlessly"
-    }
-  },
-  "f491c20f87": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10620122",
-      "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10620122/software-development-engineer-ii-aft-flow-aft-ob-flow",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Have you ever ordered from Amazon and been amazed at how fast you receive the shipment? Ever wondered how Amazon delivers to customers so fast and on promised time? Every day, Amazon engineers are relentlessly"
-    }
-  },
-  "383ccef642": {
-    "company": "Rubrik",
-    "role_type": "tech",
-    "job": {
-      "id": 8405589,
-      "title": "Software Engineer - Enterprise Apps",
-      "location": {
-        "name": "Bangalore "
-      },
-      "absolute_url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
-      "_source": "greenhouse",
-      "_token": "rubrik",
-      "_content": null
-    }
-  },
-  "15a9315335": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10620731",
-      "title": "Software Development Engineer II, Amazon Business",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "We're seeking a Software Development Engineer to lead and build technical initiatives that will reshape how businesses sell on Amazon. Our team is passionate about learning and building advanced solutions"
-    }
-  },
   "8c9f7410eb": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1062,141 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "The Amazon Business team is looking for candidates who are passionate about delivering an amazing experience to our international business customers. We focus on merging the customer experience, selection,"
+    }
+  },
+  "e874006ebd": {
+    "company": "Adobe",
+    "role_type": "tech",
+    "job": {
+      "id": "/job/Bangalore/Full-Stack-Engineer_R174197",
+      "title": "Full Stack Engineer",
+      "location": {
+        "name": "Bangalore"
+      },
+      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197",
+      "_source": "workday",
+      "_token": "adobe:wd5:external_experienced",
+      "_content": null
+    }
+  },
+  "46066d815a": {
+    "company": "Adobe",
+    "role_type": "tech",
+    "job": {
+      "id": "/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+      "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
+      "location": {
+        "name": "Noida"
+      },
+      "absolute_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+      "_source": "workday",
+      "_token": "adobe:wd5:external_experienced",
+      "_content": null
+    }
+  },
+  "b2e019e5cf": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
+      "title": "Software Engineer",
+      "location": {
+        "name": "Bangalore, Karnataka, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "c20e115afe": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139465",
+      "title": "Sr Software Engineer",
+      "location": {
+        "name": "Bangalore, Karnataka, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139465",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "b89ed3ad55": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1",
+      "title": "Sr Software Engineer",
+      "location": {
+        "name": "Bangalore, Karnataka, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "329dac130a": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
+      "title": "Software Engineer, Fullstack",
+      "location": {
+        "name": "Chennai, Tamil Nadu, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "898982c3f4": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
+      "title": "Sr Software Engineer",
+      "location": {
+        "name": "Chennai, Tamil Nadu, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "98b2f0d7ef": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
+      "title": "Sr Software Engineer",
+      "location": {
+        "name": "Chennai, Tamil Nadu, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "8fbb4d64d8": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
+      "title": "Sr Software Engineer",
+      "location": {
+        "name": "Bangalore, Karnataka, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
     }
   }
 }
