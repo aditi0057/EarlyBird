@@ -1,109 +1,4 @@
 {
-  "8c9f7410eb": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10620766",
-      "title": "Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10620766/software-development-engineer-ii-selling-partner-promotions-selling-partner-promotions",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Want to build the applications that millions of Selling Partners rely on every day to create and manage promotions on Amazon? In this role, you will design and deliver full-stack features that power the"
-    }
-  },
-  "085af38787": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10621187",
-      "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Would you like to build highly available, scalable and distributed engineering systems for one of the largest data lakes in Amazon? Does Petabyte scale sound exciting?Spektr is Amazon Ads' exabyte-scale"
-    }
-  },
-  "0b6bdd25c8": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10605152",
-      "title": "Software Development Engineer II, EU Off-Amazon Selection, EU International Technologies (EU INTech)",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10605152/software-development-engineer-ii-eu-off-amazon-selection-eu-international-technologies-eu-intech",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Off-Amazon Selection (OAS) aims to make worldwide selection discoverable and shoppable for Amazon customers using large language models and agentic AI. In EU Off-Amazon Selection (EU OAS), we bring OAS"
-    }
-  },
-  "7d2fa13886": {
-    "company": "PayPal",
-    "role_type": "fintech",
-    "job": {
-      "id": "/job/Bangalore-Karnataka-India/Software-Engineer_R0138639",
-      "title": "Software Engineer",
-      "location": {
-        "name": "Bangalore, Karnataka, India"
-      },
-      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138639",
-      "_source": "workday",
-      "_token": "paypal:wd1:jobs",
-      "_content": null
-    }
-  },
-  "e29e10ab41": {
-    "company": "Capital One",
-    "role_type": "fintech",
-    "job": {
-      "id": "/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1",
-      "title": "Distinguished Engineer - AI",
-      "location": {
-        "name": "Bangalore, In"
-      },
-      "absolute_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1",
-      "_source": "workday",
-      "_token": "capitalone:wd12:Capital_One",
-      "_content": null
-    }
-  },
-  "08d336e9f7": {
-    "company": "Intel",
-    "role_type": "tech",
-    "job": {
-      "id": "/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
-      "title": "System Debug Software Engineer",
-      "location": {
-        "name": "India, Bangalore"
-      },
-      "absolute_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
-      "_source": "workday",
-      "_token": "intel:wd1:External",
-      "_content": null
-    }
-  },
-  "f3f1f9d7dc": {
-    "company": "Intel",
-    "role_type": "tech",
-    "job": {
-      "id": "/job/India-Bangalore/Linux-System-Software-Engineer_JR0289180",
-      "title": "Linux System Software Engineer",
-      "location": {
-        "name": "India, Bangalore"
-      },
-      "absolute_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Linux-System-Software-Engineer_JR0289180",
-      "_source": "workday",
-      "_token": "intel:wd1:External",
-      "_content": null
-    }
-  },
   "96e28ffcda": {
     "company": "Intel",
     "role_type": "tech",
@@ -1197,6 +1092,111 @@
       "_source": "workday",
       "_token": "paypal:wd1:jobs",
       "_content": null
+    }
+  },
+  "0a37907d46": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10634023",
+      "title": "System Development Engineer, Amazon Global Logistics",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10634023/system-development-engineer-amazon-global-logistics",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon Global Logistics (AGL) moves millions of shipments across borders every year, and engineering excellence is at the heart of how we do it. We are forming a new team dedicated to building the automation"
+    }
+  },
+  "fa437ed0b2": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10634024",
+      "title": "System Development Engineer, Amazon Global Logistics",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10634024/system-development-engineer-amazon-global-logistics",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon Global Logistics (AGL) moves millions of shipments across borders every year, and engineering excellence is at the heart of how we do it. We are forming a new team dedicated to building the automation"
+    }
+  },
+  "865ac2b228": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10634025",
+      "title": "System Development Engineer, Amazon Global Logistics",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10634025/system-development-engineer-amazon-global-logistics",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon Global Logistics (AGL) moves millions of shipments across borders every year, and engineering excellence is at the heart of how we do it. We are forming a new team dedicated to building the automation"
+    }
+  },
+  "db0863a20a": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10634086",
+      "title": "Software Development Engineer II, Prime Benefits",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you passionate about transforming the shopping experience for millions of Prime members worldwide? Join Amazon's Benefits, Pricing & Constructs team where you'll build innovative technical solutions"
+    }
+  },
+  "b3bba3a02f": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10630984",
+      "title": "Software Development Engineer II, GroceryX",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10630984/software-development-engineer-ii-groceryx",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you excited by providing solutions that are focused on business optimizations? If so, please come and talk to us! We are the GroceryX organization within the Worldwide Grocery Stores Tech (WWGST) organization."
+    }
+  },
+  "4b2c7bc164": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10634074",
+      "title": "Software Development Engineer II, AZai, Smart Commerce",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10634074/software-development-engineer-ii-azai-smart-commerce",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Build the systems behind an AI assistant that can help a seller diagnose a sales drop and take the next step in the same conversation. As an SDE II on AZai, you'll own how agents plan, choose commerce"
+    }
+  },
+  "197c8e7356": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10630589",
+      "title": "Software Development Engineer II, Product and Offers Experience",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Do you shop on Amazon? Have you ever browsed a product detail page, scrolled through images, compared prices, checked delivery dates, and then clicked \"Add to Cart\"? That entire experience? Our team builds"
     }
   }
 }
