@@ -1,49 +1,4 @@
 {
-  "96e28ffcda": {
-    "company": "Intel",
-    "role_type": "tech",
-    "job": {
-      "id": "/job/India-Bangalore/AI-Software-Engineer---AI-Frameworks_JR0288900",
-      "title": "AI Software Engineer - AI Frameworks",
-      "location": {
-        "name": "India, Bangalore"
-      },
-      "absolute_url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/AI-Software-Engineer---AI-Frameworks_JR0288900",
-      "_source": "workday",
-      "_token": "intel:wd1:External",
-      "_content": null
-    }
-  },
-  "a371bae596": {
-    "company": "MongoDB",
-    "role_type": "tech",
-    "job": {
-      "id": 8445058,
-      "title": "Technical Services Engineer",
-      "location": {
-        "name": "Bengaluru"
-      },
-      "absolute_url": "https://www.mongodb.com/careers/job/?gh_jid=8445058",
-      "_source": "greenhouse",
-      "_token": "mongodb",
-      "_content": null
-    }
-  },
-  "e59b36c13f": {
-    "company": "MongoDB",
-    "role_type": "tech",
-    "job": {
-      "id": 8461650,
-      "title": "Technical Services Engineer",
-      "location": {
-        "name": "Gurugram"
-      },
-      "absolute_url": "https://www.mongodb.com/careers/job/?gh_jid=8461650",
-      "_source": "greenhouse",
-      "_token": "mongodb",
-      "_content": null
-    }
-  },
   "007105c052": {
     "company": "Elastic",
     "role_type": "tech",
@@ -1197,6 +1152,51 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Do you shop on Amazon? Have you ever browsed a product detail page, scrolled through images, compared prices, checked delivery dates, and then clicked \"Add to Cart\"? That entire experience? Our team builds"
+    }
+  },
+  "6b4dd7a20c": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10630985",
+      "title": "Software Development Engineer II, WWGST",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10630985/software-development-engineer-ii-wwgst",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you excited by providing solutions that are focused on business optimizations? If so, please come and talk to us! We are the GroceryX organization within the Worldwide Grocery Stores Tech (WWGST) organization."
+    }
+  },
+  "6aab930bac": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10630987",
+      "title": "Software Development Engineer II, GroceryX",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10630987/software-development-engineer-ii-groceryx",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Are you excited by providing solutions that are focused on business optimizations? If so, please come and talk to us! We are the GroceryX organization within the Worldwide Grocery Stores Tech (WWGST) organization."
+    }
+  },
+  "26fa408411": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10617654",
+      "title": "Software Development Engineer, Seller and AM GenAI Tools",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10617654/software-development-engineer-seller-and-am-genai-tools",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon's International Seller Services (ISS) org  is seeking a Software Development Engineer to be part of an engineering team working on innovative  products and tools across 3P. 3P sellers WW register"
     }
   }
 }
