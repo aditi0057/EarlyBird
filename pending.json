@@ -1,64 +1,4 @@
 {
-  "007105c052": {
-    "company": "Elastic",
-    "role_type": "tech",
-    "job": {
-      "id": 8457046,
-      "title": "Site Reliability Engineer, Platform Infrastructure",
-      "location": {
-        "name": "Australia; India"
-      },
-      "absolute_url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
-      "_source": "greenhouse",
-      "_token": "elastic",
-      "_content": null
-    }
-  },
-  "dc14f5a279": {
-    "company": "Elastic",
-    "role_type": "tech",
-    "job": {
-      "id": 8462274,
-      "title": "Software Engineer, Platform Infrastructure",
-      "location": {
-        "name": "India"
-      },
-      "absolute_url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
-      "_source": "greenhouse",
-      "_token": "elastic",
-      "_content": null
-    }
-  },
-  "12a6077212": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10622990",
-      "title": "Software Development Engineer, Vendor Experience",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about working with Amazon-scale systems, solving critical engineering problems, and delivering mission critical solutions? Does the idea of building end-to-end solutions that will delight"
-    }
-  },
-  "b177a25c8d": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10622919",
-      "title": "Software Development Engineer, Device OS",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Lab126 is an inventive research and development company that designs and engineers high-profile consumer electronics. Lab126 began in 2004 as a subsidiary of Amazon.com, Inc., originally creating"
-    }
-  },
   "8dd53a72b1": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1137,66 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Amazon's International Seller Services (ISS) org  is seeking a Software Development Engineer to be part of an engineering team working on innovative  products and tools across 3P. 3P sellers WW register"
+    }
+  },
+  "d3e3466725": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10629235",
+      "title": "Software Development Engineer III, Customer Experience Infrastructure (CXI)",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10629235/software-development-engineer-iii-customer-experience-infrastructure-cxi",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "If you\u2019re excited about solving deep technical challenges and building innovative software that directly influences how Amazon Now Dark Stores and fulfillment centers are designed and launched from the"
+    }
+  },
+  "507751e5cd": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10634198",
+      "title": "Software Development Engineer",
+      "location": {
+        "name": "Noida, Uttar Pradesh, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10634198/software-development-engineer",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Payroll Technology at Amazon is all about enabling our business to perform at scale as efficiently as possible with no defects. As Amazon's workforce grows, both in size and geography, Amazon's payroll"
+    }
+  },
+  "8903028a2c": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10632080",
+      "title": "Software Development Engineer, ESI",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "The Amazon Business team is looking for candidates who are passionate about delivering an amazing experience to our international business customers. We focus on merging the customer experience, selection,"
+    }
+  },
+  "b70d6575a7": {
+    "company": "Ping Identity",
+    "role_type": "tech",
+    "job": {
+      "id": 8990958002,
+      "title": "Software Quality Assurance Engineer II",
+      "location": {
+        "name": "India - Bangalore"
+      },
+      "absolute_url": "https://job-boards.greenhouse.io/pingidentity/jobs/8990958002",
+      "_source": "greenhouse",
+      "_token": "pingidentity",
+      "_content": null
     }
   }
 }
