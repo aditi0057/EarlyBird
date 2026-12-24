@@ -1,19 +1,4 @@
 {
-  "776c56dd1c": {
-    "company": "MongoDB",
-    "role_type": "tech",
-    "job": {
-      "id": 8333589,
-      "title": "Application engineer",
-      "location": {
-        "name": "Bengaluru"
-      },
-      "absolute_url": "https://www.mongodb.com/careers/job/?gh_jid=8333589",
-      "_source": "greenhouse",
-      "_token": "mongodb",
-      "_content": null
-    }
-  },
   "684b36de4a": {
     "company": "Twilio",
     "role_type": "tech",
@@ -1197,6 +1182,21 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "If you are looking for an opportunity to solve deep technical problems and build innovative solutions in a fast paced environment working with smart, passionate software developers, this might be the role"
+    }
+  },
+  "87dfcc0559": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10636714",
+      "title": "Software Development Engineer II, Featured Merchant Algorithm",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Do you ever struggle to explain your work? How's this: \"Do you shop at Amazon? Do you know that box that says 'Add to Cart' and shows a price? Our team owns the model which picks that offer and the customer"
     }
   }
 }
