@@ -1,64 +1,4 @@
 {
-  "7f1e9db6d8": {
-    "company": "Databricks",
-    "role_type": "data",
-    "job": {
-      "id": 8878948002,
-      "title": "Evergreen - AI Engineer, AI FDE",
-      "location": {
-        "name": "Bengaluru, India"
-      },
-      "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
-      "_source": "greenhouse",
-      "_token": "databricks",
-      "_content": null
-    }
-  },
-  "b0d4b7be2f": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10626645",
-      "title": "Software Development Engineer II, EU INTech PGX",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about writing code that makes an impact? Do you enjoy building software that serves millions of customers? At Amazon, Software Development Engineers (SDEs) tackle meaningful technical"
-    }
-  },
-  "0231243ccc": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10626644",
-      "title": "Software Development Engineer in Test II, Amazon Prime Core Services",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about building automated solutions that ensure software quality at scale? We are looking for a Software Development Engineer in Test to join our team at Amazon and help shape how we"
-    }
-  },
-  "6e391e928c": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10626653",
-      "title": "Software Development Engineer II, EU INTech PGX",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "The EU International Technology (EU INTech) charter for Partner Growth and Experiences (PGX) is established to deliver coherent and personalised experiences for Selling Partners (SP) and Amazon teams,"
-    }
-  },
   "9c895223b9": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1137,66 @@
       "_source": "workday",
       "_token": "paypal:wd1:jobs",
       "_content": null
+    }
+  },
+  "c3fe244dfd": {
+    "company": "MongoDB",
+    "role_type": "tech",
+    "job": {
+      "id": 8358109,
+      "title": "Software Engineer 3, Enterprise Advanced",
+      "location": {
+        "name": "Gurugram"
+      },
+      "absolute_url": "https://www.mongodb.com/careers/job/?gh_jid=8358109",
+      "_source": "greenhouse",
+      "_token": "mongodb",
+      "_content": null
+    }
+  },
+  "b7e16a73e0": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10637688",
+      "title": "Software Development Engineer - II",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Selling Partner Identity Verification (SPIV) team ensures that Amazon is a safe and trustworthy place to shop and an amazing place to build a successful business selling products. We support this mission"
+    }
+  },
+  "e9bb88a114": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10635017",
+      "title": "Software Development Engineer - II",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10635017/software-development-engineer-ii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Selling Partner Identity Verification (SPIV) team ensures that Amazon is a safe and trustworthy place to shop and an amazing place to build a successful business selling products. We support this mission"
+    }
+  },
+  "58ff266cff": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10635016",
+      "title": "Software Development Engineer - II",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10635016/software-development-engineer-ii",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Selling Partner Identity Verification (SPIV) team ensures that Amazon is a safe and trustworthy place to shop and an amazing place to build a successful business selling products. We support this mission"
     }
   }
 }
