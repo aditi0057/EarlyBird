@@ -1,19 +1,4 @@
 {
-  "9c895223b9": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10624515",
-      "title": "Software Development Engineer, Amazon Time & Pay Innovation",
-      "location": {
-        "name": "Hyderabad, Telangana, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon Time & Pay Innovation (T&PA) organisation is looking for Software Development Engineers who enjoy working in a green field environment building large-scale intelligent products and services that"
-    }
-  },
   "22fb2a604b": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1182,21 @@
       "_source": "amazon",
       "_token": "india",
       "_content": "Selling Partner Identity Verification (SPIV) team ensures that Amazon is a safe and trustworthy place to shop and an amazing place to build a successful business selling products. We support this mission"
+    }
+  },
+  "a790741fe2": {
+    "company": "Zscaler",
+    "role_type": "tech",
+    "job": {
+      "id": 5324348007,
+      "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
+      "location": {
+        "name": "Bangalore, IND"
+      },
+      "absolute_url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007",
+      "_source": "greenhouse",
+      "_token": "zscaler",
+      "_content": null
     }
   }
 }
