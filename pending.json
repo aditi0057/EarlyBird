@@ -1,79 +1,4 @@
 {
-  "22fb2a604b": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10590906",
-      "title": "Software Development Engineer, RBS Tech",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you excited about building the future of Retail Automation powered by Generative AI?Retail Business Services (RBS) supports Amazon's Retail business growth WW through three core tasks. These are (a)"
-    }
-  },
-  "6db842bda8": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "3187761",
-      "title": "Software Development Engineer",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/3187761/software-development-engineer",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you passionate about working with Amazon-scale systems, solving critical engineering problems, and delivering mission critical solutions? Does the idea of building end-to-end financial solutions that"
-    }
-  },
-  "b4c722f36a": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10627395",
-      "title": "Software Development Engineer II, Amazon Quick Data",
-      "location": {
-        "name": "Chennai, Tamil Nadu, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10627395/software-development-engineer-ii-amazon-quick-data",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Are you interested in working for AWS in the Generative AI domain? Are you curious in learning new technologies and passionate in designing and developing scalable solutions? Then, this is the right opportunity"
-    }
-  },
-  "eae396d6af": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "3172711",
-      "title": "Software Development Engineer II, Amazon",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/3172711/software-development-engineer-ii-amazon",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon\u2019s Selection Monitoring team is responsible for making the biggest catalog on the planet even bigger. Our systems process billions of products to algorithmically find products not already sold on"
-    }
-  },
-  "3add9e94aa": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10375342",
-      "title": "Software Development Engineer, Sidewalk Cloud, Sidewalk Cloud",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10375342/software-development-engineer-sidewalk-cloud-sidewalk-cloud",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Ring is looking for Software development Engineer to join our growing Sidewalk Cloud services team and help build a nationwide community network that will enable connectivity for millions of IOT devices."
-    }
-  },
   "b8ed092c0a": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1196,6 +1121,81 @@
       "absolute_url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007",
       "_source": "greenhouse",
       "_token": "zscaler",
+      "_content": null
+    }
+  },
+  "8d724cd2a5": {
+    "company": "Zscaler",
+    "role_type": "tech",
+    "job": {
+      "id": 5321995007,
+      "title": "Implementation Engineer, SecOps (Exposure Management)",
+      "location": {
+        "name": "Bangalore, IND"
+      },
+      "absolute_url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
+      "_source": "greenhouse",
+      "_token": "zscaler",
+      "_content": null
+    }
+  },
+  "465af77f62": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10639065",
+      "title": "Software Development Engineer, Ship With Amazon",
+      "location": {
+        "name": "Hyderabad, Telangana, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Amazon\u2019s global fulfillment network enables any merchant to ship items that are ordered on Amazon to any place on earth. There is a complex network of ways in which items move between vendor locations,"
+    }
+  },
+  "5716a55169": {
+    "company": "Citi",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Pune-Maharashtra-India/Fullstack-Developer_26996009",
+      "title": "Fullstack Developer",
+      "location": {
+        "name": "Pune Maharashtra India"
+      },
+      "absolute_url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Fullstack-Developer_26996009",
+      "_source": "workday",
+      "_token": "citi:wd5:2",
+      "_content": null
+    }
+  },
+  "fdf2e76c43": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Bangalore-Karnataka-India/Software-Engineer_R0138466",
+      "title": "Software Engineer",
+      "location": {
+        "name": "Bangalore, Karnataka, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138466",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
+      "_content": null
+    }
+  },
+  "6a375de46f": {
+    "company": "PayPal",
+    "role_type": "fintech",
+    "job": {
+      "id": "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1",
+      "title": "Sr Software Engineer",
+      "location": {
+        "name": "Chennai, Tamil Nadu, India"
+      },
+      "absolute_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1",
+      "_source": "workday",
+      "_token": "paypal:wd1:jobs",
       "_content": null
     }
   }

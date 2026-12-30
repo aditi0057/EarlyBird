@@ -878,6 +878,7 @@
   "Amazon:10636714",
   "Amazon:10636916",
   "Amazon:10637688",
+  "Amazon:10639065",
   "Amazon:3172711",
   "Amazon:3187761",
   "Amazon:3193935",
@@ -967,6 +968,7 @@
   "Citi:/job/Chennai-Tamil-Nadu-India/Python-Software-Engineer_26998717",
   "Citi:/job/Pune-Maharashtra-India/Data-Engineer---C10_25840723",
   "Citi:/job/Pune-Maharashtra-India/Data-Engineer---C11_25840727",
+  "Citi:/job/Pune-Maharashtra-India/Fullstack-Developer_26996009",
   "Citi:/job/Pune-Maharashtra-India/Generative-AI-Software-Engineer_261001423",
   "Citi:/job/Pune-Maharashtra-India/Software-Engineer---Java-Developer_26989980",
   "Citi:/job/Pune-Maharashtra-India/Software-Engineer--Full-Stack---Java--React---Engineer_26948005",
@@ -1541,6 +1543,7 @@
   "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0138414-1",
   "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer_R0137887",
   "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer_R0137893",
+  "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer_R0138466",
   "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer_R0138600",
   "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer_R0138639",
   "PayPal:/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
@@ -1568,6 +1571,7 @@
   "PayPal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0138599-1",
   "PayPal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
   "PayPal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
+  "PayPal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1",
   "PayPal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1",
   "PhonePe:6589348003",
   "PhonePe:7659530003",
@@ -1835,5 +1839,6 @@
   "Zscaler:5271559007",
   "Zscaler:5271582007",
   "Zscaler:5278557007",
+  "Zscaler:5321995007",
   "Zscaler:5324348007"
 ]
