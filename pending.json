@@ -1,19 +1,4 @@
 {
-  "b8ed092c0a": {
-    "company": "Amazon",
-    "role_type": "tech",
-    "job": {
-      "id": "10627524",
-      "title": "Sr Software Engineer, Amazon Now ",
-      "location": {
-        "name": "Bengaluru, Karnataka, IND"
-      },
-      "absolute_url": "https://www.amazon.jobs/en/jobs/10627524/sr-software-engineer-amazon-now",
-      "_source": "amazon",
-      "_token": "india",
-      "_content": "Amazon is building India's Quick Commerce offering \u2014 Amazon Now \u2014 delivering everyday essentials to customers in minutes. We build world-class technology that powers store launches at scale, curates hyper-local"
-    }
-  },
   "d82e454265": {
     "company": "Amazon",
     "role_type": "tech",
@@ -1197,6 +1182,21 @@
       "_source": "workday",
       "_token": "paypal:wd1:jobs",
       "_content": null
+    }
+  },
+  "88b521f0a8": {
+    "company": "Amazon",
+    "role_type": "tech",
+    "job": {
+      "id": "10619095",
+      "title": "Software Development Engineer, RBS Tech",
+      "location": {
+        "name": "Bengaluru, Karnataka, IND"
+      },
+      "absolute_url": "https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech",
+      "_source": "amazon",
+      "_token": "india",
+      "_content": "Retail Business Services (RBS) supports Amazon's worldwide retail growth through selection enrichment, supply-chain defect elimination, and operational process support. Our technology team builds intelligent"
     }
   }
 }
